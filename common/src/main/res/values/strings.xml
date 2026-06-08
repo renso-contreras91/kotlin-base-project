@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="txt_the_table_tb_album_does_not_exist_in_the_file">La tabla tb_album no existe en el archivo</string>
+    <string name="txt_the_table_tb_group_does_not_exist_in_the_file">La tabla tb_group no existe en el archivo</string>
+    <string name="txt_the_table_tb_figurine_does_not_exist_in_the_file">La tabla tb_figurine no existe en el archivo</string>
+    <string name="txt_missing_required_columns_in_string_string">Columnas requeridas faltantes en %1$s: %2$s</string>
+    <string name="txt_no_valid_columns_were_found_in_tb_album">No se encontraron columnas válidas en tb_album</string>
+    <string name="txt_error_processing_file_string">Error al procesar el archivo: %1$s</string>
+    <string name="txt_the_database_could_not_found_on_the_device">No se ha encontrado la base de datos en el dispositivo</string>
+    <string name="txt_the_database_was_not_found_on_the_device">No se encontró la base de datos en el dispositivo</string>
+    <string name="txt_the_file_could_not_be_read_string_string">No se pudo leer el archivo %1$s: %2$s</string>
+    <string name="txt_files_allowed">Solo se permiten archivos .db, .db-shm y .db-wal</string>
+    <string name="txt_at_least_the_main_db_file_is_required">Se requiere al menos el archivo .db principal</string>
+</resources>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Network errors -->
+    <string name="error_network">Unable to reach the server. Please check your connection and try again.</string>
+    <string name="error_timeout">Could not communicate with the server, please try again.</string>
+    <string name="error_secure_connection">Could not establish a secure connection with the server.</string>
+    <string name="error_job_cancellation">Task cancelled.</string>
+
+    <!-- HTTP errors -->
+    <string name="error_unauthorized">Your session has expired. Please log in again. %1$s</string>
+    <string name="error_forbidden">Access denied! %1$s</string>
+    <string name="error_bad_request">The server could not process the request. %1$s</string>
+    <string name="error_not_found">Page not available. %1$s</string>
+    <string name="error_conflict">The request could not be completed due to a conflict. %1$s</string>
+    <string name="error_payload_too_large">The request exceeds the server limits. %1$s</string>
+    <string name="error_make_payment">This content is not available until payment is made. %1$s</string>
+    <string name="error_server">The server is currently unavailable, please try again. %1$s</string>
+
+    <!-- Generic error -->
+    <string name="error_unknown">An error has occurred.</string>
+    <string name="error_empty_response">An error occurred.</string>
+
+    <!-- General -->
+    <string name="txt_space" />
+    <string name="txt_android">Android</string>
+    <string name="fcm_default_channel_id">android_default_channel</string>
+
+    <!-- Common actions -->
+    <string name="txt_update">Update</string>
+    <string name="txt_postpone">Postpone</string>
+
+    <!-- Navigation / Drawer -->
+    <string name="txt_home">Home</string>
+    <string name="txt_exit">Sign out</string>
+
+    <!-- Permissions -->
+    <string name="txt_permission_denied">Permission denied</string>
+
+    <!-- PDF / Share -->
+    <string name="txt_there_is_no_pdf_viewer_installed">There is no PDF viewer installed.</string>
+    <string name="txt_no_app_available_to_share">No app available to share</string>
+    <string name="txt_no_email_app_installed">No email app installed on your device</string>
+
+    <!-- Authentication -->
+    <string name="txt_email">Email</string>
+    <string name="txt_password">Password</string>
+    <string name="txt_sign_in">Sign in</string>
+    <string name="txt_enter_email">Enter email</string>
+    <string name="txt_enter_a_password_of_at_least_int_characters">Enter a password of at least %1$d characters</string>
+    <string name="txt_remember_my_account">Remember my account</string>
+    <string name="txt_forgot_your_password">Forgot your password?</string>
+
+    <!-- Dark mode / Theme -->
+    <string name="txt_device_settings">Device settings</string>
+    <string name="txt_dark_mode">Dark mode</string>
+    <string name="txt_light_mode">Light mode</string>
+
+    <!-- Launcher -->
+    <string name="txt_dont_forget_to_leave_us_a_review_on_the_play_store">Leave us a review on the Play Store! 🌟</string>
+
+    <!-- Filters -->
+    <string name="txt_all">All</string>
+    <string name="txt_completed">Completed</string>
+    <string name="txt_incompleted">Incomplete</string>
+    <string name="txt_with_repeated">With repeated</string>
+    <string name="txt_favorites">Favorites</string>
+
+    <!-- Sorting -->
+    <string name="txt_created_asc">Oldest first</string>
+    <string name="txt_created_desc">Newest first</string>
+    <string name="txt_updated_asc">Last updated first</string>
+    <string name="txt_updated_desc">Recently updated</string>
+
+    <!-- Autocomplete -->
+    <string name="txt_others">Others</string>
+
+    <!-- Item variants -->
+    <string name="txt_normal">Normal</string>
+    <string name="txt_bronze">Bronze</string>
+    <string name="txt_silver">Silver</string>
+    <string name="txt_golden">Gold</string>
+    <string name="txt_chrome">Chrome</string>
+    <string name="txt_holographic">Holographic</string>
+    <string name="txt_foil">Foil</string>
+    <string name="txt_special">Special</string>
+    <string name="txt_buildable">Buildable</string>
+    <string name="txt_die_cut">Die cut</string>
+    <string name="txt_scratch">Scratch</string>
+    <string name="txt_fabric">Fabric</string>
+
+    <!-- Collection types -->
+    <string name="txt_collection_type_sticker">Sticker</string>
+    <string name="txt_collection_type_tap">Tap</string>
+    <string name="txt_collection_type_card">Card</string>
+
+    <!-- Collection creation -->
+    <string name="txt_new_empty_collection">New empty collection</string>
+    <string name="txt_new_from_catalog">New from catalog</string>
+</resources>

@@ -1,0 +1,23 @@
+# Sensitive — never commit
+local.properties
+app.properties
+google-services.json
+GoogleService-Info.plist
+*.env
+*.env.*
+
+# Build output
+build/
+.gradle/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Claude Code
+.claude/

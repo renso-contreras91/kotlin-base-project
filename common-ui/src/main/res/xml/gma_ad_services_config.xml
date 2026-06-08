@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ad_services_config xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ejemplo: habilitar medición de anuncios -->
+    <property android:name="measurement" android:value="true" />
+    <!-- Ejemplo: habilitar remarketing -->
+    <property android:name="remarketing" android:value="true" />
+</ad_services_config>

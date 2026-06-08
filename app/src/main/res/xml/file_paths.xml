@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cache interna -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Cache externa (donde guardas la compresión) -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+
+    <!-- Fotos tomadas por la cámara -->
+    <external-files-path
+        name="pictures"
+        path="Pictures/" />
+
+    <!-- PDFs u otros documentos persistentes -->
+    <external-files-path
+        name="documents"
+        path="Documents/" />
+
+    <!-- Copia temporal de PDFs de MediaStore para compartir via FileProvider.
+         Necesario en Android Q+ donde MIUI bloquea URIs content://media/ directos. -->
+    <cache-path
+        name="pdf_share"
+        path="pdf_share/" />
+
+    <!-- Compresión temporal: filesDir, nunca limpiado por Android -->
+    <files-path
+        name="compress_temp"
+        path="compress_temp/" />
+</paths>

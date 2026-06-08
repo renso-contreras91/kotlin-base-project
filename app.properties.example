@@ -1,0 +1,13 @@
+# Copy this file to app.properties and fill in your values.
+# app.properties is gitignored — never commit it.
+
+# AdMob - Banner
+ADS_BANNER_ID_DEV="ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX"
+ADS_BANNER_ID_PROD="ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX"
+
+# AdMob - Rewarded
+ADS_REWARDED_ID_DEV="ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX"
+ADS_REWARDED_ID_PROD="ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX"
+
+# Support
+SUPPORT_EMAIL="support@yourdomain.com"

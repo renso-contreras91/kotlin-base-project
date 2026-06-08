@@ -1,0 +1,98 @@
+<resources>
+    <!-- Errores de red -->
+    <string name="error_network">No se puede acceder al servidor. Verifique su conexión e inténtelo nuevamente.</string>
+    <string name="error_timeout">No se pudo comunicar con el servidor, vuelva a intentarlo.</string>
+    <string name="error_secure_connection">No se ha podido establecer una conexión segura con el servidor.</string>
+    <string name="error_job_cancellation">Tarea cancelada.</string>
+
+    <!-- Errores HTTP -->
+    <string name="error_unauthorized">Su sesión ha expirado. Por favor vuelva a iniciar sesión. %1$s</string>
+    <string name="error_forbidden">¡Acceso denegado! %1$s</string>
+    <string name="error_bad_request">El servidor no puede procesar la petición. %1$s</string>
+    <string name="error_not_found">Página no disponible. %1$s</string>
+    <string name="error_conflict">La solicitud no pudo completarse debido a un conflicto. %1$s</string>
+    <string name="error_payload_too_large">La solicitud es mayor que los límites del servidor. %1$s</string>
+    <string name="error_make_payment">El contenido no está disponible hasta realizar un pago. %1$s</string>
+    <string name="error_server">El servidor no está disponible, vuelva a intentarlo. %1$s</string>
+
+    <!-- Error genérico -->
+    <string name="error_unknown">Ha ocurrido un error.</string>
+    <string name="error_empty_response">Ocurrió un error.</string>
+
+    <!-- General -->
+    <string name="txt_space" />
+    <string name="txt_android">Android</string>
+    <string name="fcm_default_channel_id">android_default_channel</string>
+
+    <!-- Acciones comunes -->
+    <string name="txt_update">Actualizar</string>
+    <string name="txt_postpone">Posponer</string>
+
+    <!-- Navegación / Drawer -->
+    <string name="txt_home">Inicio</string>
+    <string name="txt_exit">Salir</string>
+
+    <!-- Permisos -->
+    <string name="txt_permission_denied">Permiso denegado</string>
+
+    <!-- PDF / Compartir -->
+    <string name="txt_there_is_no_pdf_viewer_installed">No hay visor de PDF instalado.</string>
+    <string name="txt_no_app_available_to_share">Sin acciones disponibles</string>
+    <string name="txt_no_email_app_installed">No tienes ninguna aplicación de correo instalada</string>
+
+    <!-- Autenticación -->
+    <string name="txt_email">Correo</string>
+    <string name="txt_password">Contraseña</string>
+    <string name="txt_sign_in">Iniciar sesión</string>
+    <string name="txt_enter_email">Ingrese el correo electrónico</string>
+    <string name="txt_enter_a_password_of_at_least_int_characters">Ingresa una contraseña de al menos %1$d caracteres</string>
+    <string name="txt_remember_my_account">Recordar mi cuenta</string>
+    <string name="txt_forgot_your_password">¿Olvidaste tu contraseña?</string>
+
+    <!-- Modo oscuro / Tema -->
+    <string name="txt_device_settings">Configuración del dispositivo</string>
+    <string name="txt_dark_mode">Modo oscuro</string>
+    <string name="txt_light_mode">Modo claro</string>
+
+    <!-- Launcher -->
+    <string name="txt_dont_forget_to_leave_us_a_review_on_the_play_store">¡Déjanos tu reseña en Play Store! 🌟</string>
+
+    <!-- Filtros -->
+    <string name="txt_all">Todos</string>
+    <string name="txt_completed">Completadas</string>
+    <string name="txt_incompleted">Incompletas</string>
+    <string name="txt_with_repeated">Con repetidas</string>
+    <string name="txt_favorites">Favoritos</string>
+
+    <!-- Ordenamiento -->
+    <string name="txt_created_asc">Más antiguas primero</string>
+    <string name="txt_created_desc">Más recientes primero</string>
+    <string name="txt_updated_asc">Actualización más antigua</string>
+    <string name="txt_updated_desc">Actualización reciente</string>
+
+    <!-- Autocompletado -->
+    <string name="txt_others">Otros</string>
+
+    <!-- Variantes de ítems -->
+    <string name="txt_normal">Normal</string>
+    <string name="txt_bronze">Bronce</string>
+    <string name="txt_silver">Plata</string>
+    <string name="txt_golden">Dorada</string>
+    <string name="txt_chrome">Cromada</string>
+    <string name="txt_holographic">Holográfica</string>
+    <string name="txt_foil">Brillante</string>
+    <string name="txt_special">Especial</string>
+    <string name="txt_buildable">Armable</string>
+    <string name="txt_die_cut">Troquelada</string>
+    <string name="txt_scratch">Rasca</string>
+    <string name="txt_fabric">Tela</string>
+
+    <!-- Tipos de colección -->
+    <string name="txt_collection_type_sticker">Figuritas</string>
+    <string name="txt_collection_type_tap">Tap</string>
+    <string name="txt_collection_type_card">Cartas</string>
+
+    <!-- Creación de colección -->
+    <string name="txt_new_empty_collection">Nueva colección vacía</string>
+    <string name="txt_new_from_catalog">Nueva desde catálogo</string>
+</resources>

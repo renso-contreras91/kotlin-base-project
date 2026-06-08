@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "message": "Usuario logueado",
+  "data": {
+    "user": {
+      "id": "11111-222-3333-444-555555",
+      "email": "test@gmail.com",
+      "name": "Test",
+      "countryCode": "PE"
+    },
+    "accessToken": "6666-77-88-95f2342-45645",
+    "refreshToken": "1541-4373-4584-4576-56795679"
+  }
+}
